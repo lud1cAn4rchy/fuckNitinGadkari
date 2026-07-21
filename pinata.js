@@ -39,6 +39,7 @@
 
   // ---- Audio: everything plays from files instead of being synthesized ----
   const hitSound = new Audio(HIT_SOUND_SRC);
+  hitSound.audio = 0.5;
   hitSound.preload = 'auto';
 
   const celebrationSound = new Audio(CELEBRATION_SOUND_SRC);
